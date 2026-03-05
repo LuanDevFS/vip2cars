@@ -70,7 +70,7 @@ Incluye dos partes principales:
 
 ### Instalacion y configuracion
 
-1. **Clonar este repositorio**.
+1. **Clonar este repositorio**. (https://github.com/LuanDevFS/vip2cars)
 2. **Instalar dependencias de PHP** con Composer:
 
 ```bash
